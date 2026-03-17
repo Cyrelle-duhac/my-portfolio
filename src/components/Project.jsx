@@ -10,12 +10,12 @@ const PROJECTS = [
       "Created a personal portfolio site to show my projects, skills, and background. The site includes responsive layouts, smooth navigation, and interactive components.",
   },
   {
-    id: "chatbot",
-    title: "AI Chatbot",
+    id: "Handa AI",
+    title: "AI Recommendation",
     role: "Developer",
     tech: ["JavaScript", "AI API"],
     details:
-      "Built a chatbot interface that connects to an AI service, allowing users to send messages and receive intelligent responses.",
+      "Built a HANDA AI that connects to an AI service, allowing users to ask for recommendations and receive intelligent responses.",
   },
 ];
 
